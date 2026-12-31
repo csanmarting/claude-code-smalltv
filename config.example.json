@@ -1,0 +1,6 @@
+{
+  "ip": "",
+  "image_name": "claude.gif",
+  "interval_seconds": 15,
+  "context_window": 1000000
+}
